@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="リラク&エステサロン クローバー — 浅草駅5番出口徒歩1分。指圧・泡洗体・アカスリ・アロマリンパマッサージ。個室あり・毎日11:00〜23:30営業。">
+  <title>リラク&エステサロン クローバー | 浅草駅徒歩1分のリラクゼーションサロン</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Sans+SC:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="../landing.html" class="logo">Clover</a>
+      <button class="nav-toggle" aria-label="メニューを開く" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#shiatsu">指圧</a></li>
+          <li><a href="#wash">泡洗体・アカスリ</a></li>
+          <li><a href="#popular">コース</a></li>
+          <li><a href="#info">ご案内</a></li>
+          <li><a href="#visit">アクセス</a></li>
+        </ul>
+        <div class="lang-switch">
+          <a href="../cn/">中文</a>
+          <a href="../en/">EN</a>
+          <a href="../jp/" class="active">日本語</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-carousel" id="heroCarousel">
+        <div class="hero-slide active" style="background-image: url(../assets/images/interior-01.webp);"></div>
+      </div>
+      <div class="hero-grid-overlay"></div>
+      <div class="hero-content container">
+        <p class="hero-tag">東京・浅草 | 浅草駅徒歩1分</p>
+        <h1>浅草駅から徒歩1分、<br>癒しのリラク＆エステ。</h1>
+        <p class="hero-sub">指圧・泡洗体・アカスリ・アロマリンパ。浅草観光の合間にも、お仕事帰りにも、個室でゆったりおくつろぎください。</p>
+        <div class="hero-cta">
+          <a href="#shiatsu" class="btn btn-primary">コースを見る</a>
+          <a href="../booking.html" class="btn btn-whatsapp">
+            <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.884-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            WhatsAppで予約
+          </a>
+        </div>
+        <div class="hero-quick-nav">
+          <a href="#shiatsu" class="hero-nav-pill">指圧</a>
+          <a href="#wash" class="hero-nav-pill">泡洗体・アカスリ</a>
+          <a href="#popular" class="hero-nav-pill">コース</a>
+          <a href="#visit" class="hero-nav-pill">アクセス</a>
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <section class="intro section">
+      <div class="container intro-grid">
+        <div class="intro-text">
+          <h2>浅草の中心で<br>心と体をリセット</h2>
+          <p>クローバーは浅草駅5番出口から徒歩1分のリラク＆エステサロンです。指圧・アカスリ・アロマリンパからよもぎ蒸しまで、個室でゆったりとお楽しみいただけます。女性スタッフ在籍、男性のお客様も歓迎です。</p>
+          <p class="intro-jp">当日のご予約・夜20時以降のご来店もOKです。</p>
+        </div>
+        <div class="intro-features">
+          <div class="intro-promo-image">
+            <img src="../assets/images/interior-02.webp" alt="クローバー 待合スペース" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section" id="shiatsu">
+      <div class="container">
+        <header class="section-header">
+          <h2>Shiatsu Massage</h2>
+          <p class="section-sub">ツボを的確にとらえ、全身の疲れを芯からほぐす本格指圧。</p>
+        </header>
+        <div class="service-photo">
+          <img src="../assets/images/service-shiatsu.webp" alt="クローバー 指圧マッサージ" loading="lazy">
+        </div>
+          <article class="service-card service-card-wide">
+            <div class="service-card-header">
+              <h3>指圧マッサージ</h3>
+            </div>
+            <p class="service-desc">短時間の集中ケアから全身じっくりコースまで。</p>
+            <div class="price-list">
+              <a href="../booking.html?service=Shiatsu%2030%20min"><span>30分</span><span class="amount">¥4,000</span></a>
+              <a href="../booking.html?service=Shiatsu%2060%20min"><span>60分</span><span class="amount">¥8,000</span></a>
+            </div>
+            <a href="../booking.html" class="btn-booking">
+              <svg viewBox="0 0 24 24" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.884-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" fill="currentColor"/></svg>
+              WhatsAppで予約
+            </a>
+          </article>
+      </div>
+    </section>
+
+    <section class="services section section-alt" id="wash">
+      <div class="container">
+        <header class="section-header">
+          <h2>Body Wash &amp; Scrub</h2>
+          <p class="section-sub">泡洗体（バブルボディウォッシュ）、アカスリまたはアロマリンパマッサージ。</p>
+        </header>
+        <div class="service-grid service-grid-2">
+          <article class="service-card">
+            <div class="service-card-header">
+              <h3>泡洗体</h3>
+            </div>
+            <p class="service-desc">きめ細かな泡で全身を優しく洗い上げます。</p>
+            <div class="price-list">
+              <a href="../booking.html?service=Bubble%20Body%20Wash%2030%20min"><span>30分</span><span class="amount">¥5,000</span></a>
+            </div>
+            <a href="../booking.html" class="btn-booking">
+              <svg viewBox="0 0 24 24" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.884-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" fill="currentColor"/></svg>
+              WhatsAppで予約
+            </a>
+          </article>
+          <article class="service-card">
+            <div class="service-card-header">
+              <h3>アカスリ or アロマリンパ</h3>
+            </div>
+            <p class="service-desc">アカスリ、またはアロマリンパマッサージをお選びいただけます。</p>
+            <div class="price-list">
+              <a href="../booking.html?service=Body%20Scrub%20or%20Aroma%20Lymphatic%2030%20min"><span>30分</span><span class="amount">¥5,500</span></a>
+              <a href="../booking.html?service=Body%20Scrub%20or%20Aroma%20Lymphatic%2040%20min"><span>40分</span><span class="amount">¥6,600</span></a>
+              <a href="../booking.html?service=Body%20Scrub%20or%20Aroma%20Lymphatic%2060%20min"><span>60分</span><span class="amount">¥8,800</span></a>
+            </div>
+            <a href="../booking.html" class="btn-booking">
+              <svg viewBox="0 0 24 24" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.884-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" fill="currentColor"/></svg>
+              WhatsAppで予約
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section" id="popular">
+      <div class="container">
+        <header class="section-header">
+          <h2>Popular Course</h2>
+          <p class="section-sub">泡洗体 or アカスリ＋アロマリンパ＋シャワーのセットコース。</p>
+        </header>
+          <article class="service-card service-card-wide">
+            <div class="service-card-header">
+              <h3>人気コース</h3>
+            </div>
+            <ul class="includes">
+              <li>泡洗体 または アカスリ</li>
+              <li>アロマリンパマッサージ</li>
+              <li>シャワー</li>
+            </ul>
+            <div class="price-list">
+              <a href="../booking.html?service=Popular%20Course%2060%20min"><span>60分</span><span class="amount">¥12,000</span></a>
+              <a href="../booking.html?service=Popular%20Course%2090%20min"><span>90分</span><span class="amount">¥17,000</span></a>
+              <a href="../booking.html?service=Popular%20Course%20120%20min"><span>120分</span><span class="amount">¥23,000</span></a>
+            </div>
+            <a href="../booking.html" class="btn-booking">
+              <svg viewBox="0 0 24 24" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.884-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" fill="currentColor"/></svg>
+              WhatsAppで予約
+            </a>
+          </article>
+      </div>
+    </section>
+
+    <section class="services section section-alt" id="recommend">
+      <div class="container">
+        <header class="section-header">
+          <h2>Recommended Course</h2>
+          <p class="section-sub">アカスリ＋泡洗体＋アロマリンパ＋シャワー＋爪切りのフルセットコース。</p>
+        </header>
+          <article class="service-card service-card-wide">
+            <div class="service-card-header">
+              <h3>おすすめコース</h3>
+            </div>
+            <ul class="includes">
+              <li>アカスリ</li>
+              <li>泡洗体</li>
+              <li>アロマリンパマッサージ</li>
+              <li>シャワー</li>
+              <li>爪切り</li>
+            </ul>
+            <div class="price-list">
+              <a href="../booking.html?service=Recommended%20Course%2040%20min"><span>40分</span><span class="amount">¥12,000</span></a>
+              <a href="../booking.html?service=Recommended%20Course%2070%20min"><span>70分</span><span class="amount">¥18,000</span></a>
+              <a href="../booking.html?service=Recommended%20Course%2090%20min"><span>90分</span><span class="amount">¥22,000</span></a>
+              <a href="../booking.html?service=Recommended%20Course%20130%20min"><span>130分</span><span class="amount">¥28,000</span></a>
+            </div>
+            <a href="../booking.html" class="btn-booking">
+              <svg viewBox="0 0 24 24" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.884-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" fill="currentColor"/></svg>
+              WhatsAppで予約
+            </a>
+          </article>
+      </div>
+    </section>
+
+    <section class="services section" id="info">
+      <div class="container">
+        <header class="section-header">
+          <h2>Store Information</h2>
+        </header>
+        <article class="service-card service-card-wide">
+          <ul class="includes">
+            <li>営業時間 11:00〜23:30・不定休</li>
+            <li>個室あり・お着替えあり・ドリンクサービスあり</li>
+            <li>女性スタッフ在籍・男性のお客様も歓迎</li>
+            <li>当日予約OK・2名以上でのご利用OK</li>
+            <li>お支払い：現金 / クレジットカード VISA・Mastercard・JCB・AMEX・Diners・Discover / PayPay・楽天Pay</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="env-carousel-section" aria-label="店内環境">
+      <div class="container">
+        <header class="section-header">
+          <h2>Our Space</h2>
+        </header>
+        <div class="env-carousel" id="envCarousel">
+          <div class="env-carousel-track" id="envTrack">
+            <div class="env-carousel-slide">
+              <img src="../assets/images/interior-01.webp" alt="クローバー 施術ルーム" loading="lazy">
+            </div>
+            <div class="env-carousel-slide">
+              <img src="../assets/images/interior-02.webp" alt="クローバー 待合スペース" loading="lazy">
+            </div>
+            <div class="env-carousel-slide">
+              <img src="../assets/images/service-shiatsu.webp" alt="クローバー 施術イメージ" loading="lazy">
+            </div>
+          </div>
+        </div>
+        <div class="env-carousel-nav">
+          <button class="env-carousel-btn" id="envPrev" aria-label="前のスライド">&larr;</button>
+          <div class="env-dots" id="envDots"></div>
+          <button class="env-carousel-btn" id="envNext" aria-label="次のスライド">&rarr;</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit section" id="visit">
+      <div class="container visit-grid">
+        <div class="visit-info">
+          <h2>リラク&エステサロン クローバー</h2>
+          <div class="visit-details">
+            <div class="visit-item">
+              <h4>住所</h4>
+              <p>〒111-0033<br>東京都台東区花川戸1丁目2-8<br>コーポ花川戸 403室</p>
+            </div>
+            <div class="visit-item">
+              <h4>交通</h4>
+              <p>東京メトロ銀座線「浅草駅」5番出口 徒歩1分</p>
+            </div>
+            <div class="visit-item">
+              <h4>営業時間</h4>
+              <p>11:00〜23:30（不定休）</p>
+            </div>
+            <a href="../booking.html" class="btn-booking">
+              <svg viewBox="0 0 24 24" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.884-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" fill="currentColor"/></svg>
+              WhatsAppで予約
+            </a>
+            <div class="visit-item">
+              <h4>電話</h4>
+              <p><a href="tel:+81362317145">+81 3-6231-7145</a></p>
+            </div>
+          </div>
+          <a href="https://maps.app.goo.gl/JyJKpaAMpkUAn1q76" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Google マップで開く</a>
+        </div>
+        <div class="visit-map">
+          <iframe
+            title="クローバー 地図"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3238.9!2d139.7985819!3d35.7114706!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188f0e359da92d%3A0xac2dbcd93431359e!2z44Kv44Ot44O844OQ44O8!5e0!3m2!1sja!2sjp!5m2!1sja!2sjp"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="logo">Clover</span>
+      <p class="footer-tagline">浅草駅から徒歩1分、癒しのひとときを。</p>
+      <p class="footer-copy">&copy; Clover Asakusa. All rights reserved.</p>
+      <p class="footer-powered">Powered by <a href="https://reserveinjp.com/" target="_blank" rel="noopener">reserveinjp.</a></p>
+    </div>
+  </footer>
+
+<button class="back-to-top" id="backToTop" aria-label="トップへ戻る" title="トップへ戻る">&uarr;</button>
+  <script src="../script.js"></script>
+</body>
+</html>
