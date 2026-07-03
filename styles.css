@@ -1659,3 +1659,227 @@ html[lang="zh-CN"] .logo {
   background: var(--gold);
   border-color: var(--gold);
 }
+
+
+/* ---- Clover landing: split card layout ---- */
+
+.clv-landing {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.1rem;
+  padding: 40px 20px;
+  background:
+    radial-gradient(circle at 12% 16%, rgba(111, 155, 110, 0.09), transparent 40%),
+    radial-gradient(circle at 88% 88%, rgba(184, 149, 107, 0.1), transparent 45%),
+    var(--cream);
+}
+
+.clv-card {
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  width: min(960px, 100%);
+  background: var(--white);
+  border: 1px solid rgba(184, 149, 107, 0.18);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(44, 44, 44, 0.1);
+  animation: clvUp 0.9s ease-out;
+}
+
+@keyframes clvUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.clv-media {
+  position: relative;
+}
+
+.clv-media img {
+  width: 100%;
+  height: 100%;
+  min-height: 480px;
+  object-fit: cover;
+}
+
+.clv-body {
+  padding: clamp(1.8rem, 4vw, 3rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1.05rem;
+  text-align: left;
+}
+
+.clv-mark {
+  font-size: 1.5rem;
+  line-height: 1;
+  color: #6f9b6e;
+}
+
+.clv-name {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 5vw, 2.9rem);
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  line-height: 1.1;
+  color: var(--charcoal);
+}
+
+.clv-kana {
+  font-size: 0.72rem;
+  letter-spacing: 0.3em;
+  color: var(--gold);
+}
+
+.clv-tagline {
+  font-size: 0.88rem;
+  line-height: 1.9;
+  color: var(--charcoal-light);
+}
+
+.clv-langs {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.clv-langs a {
+  flex: 1;
+  text-align: center;
+  padding: 0.75rem 0.4rem;
+  border: 1px solid rgba(184, 149, 107, 0.35);
+  border-radius: 8px;
+  transition: all var(--transition);
+}
+
+.clv-langs a:hover {
+  border-color: #6f9b6e;
+  background: rgba(111, 155, 110, 0.08);
+  transform: translateY(-2px);
+}
+
+.clv-langs .lang-label {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+
+.clv-langs .lang-sub {
+  display: block;
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
+  color: var(--charcoal-light);
+  margin-top: 1px;
+}
+
+.clv-ctas {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.clv-btn {
+  flex: 1;
+  min-width: 170px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0.85rem 1rem;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  border: 1px solid transparent;
+  transition: all var(--transition);
+}
+
+.clv-btn svg {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+}
+
+.clv-btn-wa {
+  background: #1E8E4F;
+  border-color: #1E8E4F;
+  color: #fff;
+}
+
+.clv-btn-wa svg { fill: currentColor; }
+
+.clv-btn-wa:hover {
+  background: #20A05A;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(30, 142, 79, 0.3);
+}
+
+.clv-btn-tel {
+  background: transparent;
+  border-color: rgba(44, 44, 44, 0.4);
+  color: var(--charcoal);
+}
+
+.clv-btn-tel:hover {
+  background: var(--charcoal);
+  color: var(--cream);
+  transform: translateY(-2px);
+}
+
+.clv-info {
+  border-top: 1px dashed rgba(184, 149, 107, 0.35);
+  padding-top: 0.95rem;
+  font-size: 0.78rem;
+  line-height: 1.9;
+  color: var(--charcoal-light);
+}
+
+.clv-info .hours {
+  color: var(--gold);
+  letter-spacing: 0.06em;
+}
+
+.clv-info a {
+  border-bottom: 1px solid rgba(184, 149, 107, 0.35);
+}
+
+.clv-info a:hover {
+  color: var(--gold);
+}
+
+.clv-foot {
+  font-size: 0.68rem;
+  color: rgba(90, 90, 90, 0.7);
+}
+
+.clv-foot a {
+  border-bottom: 1px solid currentColor;
+}
+
+@media (max-width: 860px) {
+  .clv-card {
+    grid-template-columns: 1fr;
+  }
+
+  .clv-media img {
+    min-height: 0;
+    aspect-ratio: 16 / 9;
+  }
+
+  .clv-body {
+    text-align: center;
+  }
+
+  .clv-info {
+    text-align: center;
+  }
+
+  .clv-mark {
+    margin-inline: auto;
+  }
+}
